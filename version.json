@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "1.1.1",
   "apkUrl": "https://raw.githubusercontent.com/justsemih/KaliciPano-App/main/KaliciPano.apk",
-  "notes": "Otomatik güncelleme desteği eklendi. Bundan sonraki güncellemeler uygulama içinden tek dokunuşla indirip kurulabilir."
+  "notes": "Açılışta çökme düzeltildi (R8 küçültme kapatıldı) ve hata görüntüleyici (CrashActivity) eklendi."
 }
