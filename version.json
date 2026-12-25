@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/justsemih/KaliciPano-App/main/KaliciPano-v1.3.0.apk",
-  "notes": "Fotoğraf & ekran görüntüsü (SS) desteği eklendi! Kopyalanan görseller ve yeni SS'ler otomatik kaydedilir, tek dokunuşla panoya kopyalanıp yapıştırılabilir."
+  "versionCode": 8,
+  "versionName": "1.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/justsemih/KaliciPano-App/main/KaliciPano-v1.4.0.apk",
+  "notes": "Fotoğraflara basılı tutarak tam ekran (yakınlaştırılabilir) önizleme ve tüm kayıtlara not/etiket ekleme özelliği geldi! Not eklediğin IBAN'a tıklayınca yine sadece temiz IBAN kopyalanır, arama çubuğu notlarda da arar."
 }
