@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.1",
-  "apkUrl": "https://raw.githubusercontent.com/justsemih/KaliciPano-App/main/KaliciPano.apk",
-  "notes": "Uygulama açılışında panodaki yeni metin artık otomatik kaydediliyor. Arka plan okumasına 1x1 görünmez overlay fallback ve Ayarlar'a canlı durum satırı eklendi."
+  "versionCode": 6,
+  "versionName": "1.2.2",
+  "apkUrl": "https://raw.githubusercontent.com/justsemih/KaliciPano-App/main/KaliciPano-v1.2.2.apk",
+  "notes": "Güncelleme kontrolündeki 5 dakikalık CDN gecikmesi kaldırıldı (artık anlık). Uygulama açılışında panodaki yeni metin otomatik kaydedilir ve arka plan yakalamaya 1x1 görünmez overlay fallback eklendi."
 }

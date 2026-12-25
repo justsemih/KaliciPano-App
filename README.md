@@ -2,5 +2,5 @@
 
 Bu repo yalnızca **Kalıcı Pano** Android uygulamasının güncel APK dosyasını ve otomatik güncelleme bilgisini (`version.json`) içerir.
 
-- **Son sürüm:** `v1.2.1`
-- **Doğrudan indir:** [KaliciPano.apk](https://raw.githubusercontent.com/justsemih/KaliciPano-App/main/KaliciPano.apk)
+- **Son sürüm:** `v1.2.2`
+- **Doğrudan indir:** [KaliciPano-v1.2.2.apk](https://raw.githubusercontent.com/justsemih/KaliciPano-App/main/KaliciPano-v1.2.2.apk)
