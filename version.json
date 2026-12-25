@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.0",
+  "versionCode": 5,
+  "versionName": "1.2.1",
   "apkUrl": "https://raw.githubusercontent.com/justsemih/KaliciPano-App/main/KaliciPano.apk",
-  "notes": "Shizuku ile %100 otomatik arka plan pano yakalama eklendi! Ayarlar'dan aktif edebilir veya ADB komutunu kopyalayabilirsin."
+  "notes": "Uygulama açılışında panodaki yeni metin artık otomatik kaydediliyor. Arka plan okumasına 1x1 görünmez overlay fallback ve Ayarlar'a canlı durum satırı eklendi."
 }
